@@ -1,0 +1,1 @@
+<img src="{{ asset('image/nobg.png') }}" alt="My Unique Logo" style="width: 100px; height: auto;" />
